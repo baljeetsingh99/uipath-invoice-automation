@@ -1,0 +1,123 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "File Created",
+      "activityId": "NewFileCreated_1",
+      "resource": "EventTrigger",
+      "key": "c3c57c0a-c720-4cca-b03c-9d84e6d7f3ec",
+      "id": "EventTriggerc3c57c0a-c720-4cca-b03c-9d84e6d7f3ecc3c57c0a-c720-4cca-b03c-9d84e6d7f3ecFalse",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "c3c57c0a-c720-4cca-b03c-9d84e6d7f3ec",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "ActivityName": "File Created",
+        "Connector": "uipath-google-drive",
+        "FilterExpression": "(ParentID=='1BTafUyTqSnsLCEHntsOM_lzdekgP3L6_')&&((Extension=='pdf'))",
+        "ObjectName": "File",
+        "Operation": "FILE_CREATED"
+      }
+    },
+    {
+      "activityDisplayName": "File Created",
+      "activityId": "NewFileCreated_1",
+      "resource": "Property",
+      "key": "c3c57c0a-c720-4cca-b03c-9d84e6d7f3ec.File Created",
+      "id": "Propertyc3c57c0a-c720-4cca-b03c-9d84e6d7f3ec.File Created01_Input_InvoicesFalse1BTafUyTqSnsLCEHntsOM_lzdekgP3L6_False",
+      "value": {
+        "FullName": {
+          "defaultValue": "01_Input_Invoices",
+          "isExpression": false,
+          "displayName": "In location",
+          "description": "The location where file is created"
+        },
+        "ParentID": {
+          "defaultValue": "1BTafUyTqSnsLCEHntsOM_lzdekgP3L6_",
+          "isExpression": false,
+          "displayName": "In location",
+          "description": "The location where file is created"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "File Created",
+        "ObjectName": "File",
+        "DisplayLabel": "FullName",
+        "PrimaryKey": "ParentID",
+        "TriggerCreateParameters": "ParentDriveID",
+        "ParentResourceKey": "EventTrigger.c3c57c0a-c720-4cca-b03c-9d84e6d7f3ec"
+      }
+    },
+    {
+      "activityDisplayName": "Download File",
+      "activityId": "DownloadFileConnections_1",
+      "resource": "Connection",
+      "key": "c3c57c0a-c720-4cca-b03c-9d84e6d7f3ec",
+      "id": "Connectionc3c57c0a-c720-4cca-b03c-9d84e6d7f3ecc3c57c0a-c720-4cca-b03c-9d84e6d7f3ecFalse",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "c3c57c0a-c720-4cca-b03c-9d84e6d7f3ec",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-google-drive",
+        "UseConnectionService": "True"
+      }
+    },
+    {
+      "activityDisplayName": "Add Queue Item",
+      "activityId": "AddQueueItem_2",
+      "resource": "queue",
+      "key": "Invoices_Queue",
+      "id": "queueInvoices_QueueInvoices_QueueFalse",
+      "value": {
+        "name": {
+          "defaultValue": "Invoices_Queue",
+          "isExpression": false,
+          "displayName": "Queue name"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Move File or Folder",
+      "activityId": "MoveFileConnections_1",
+      "resource": "Property",
+      "key": "c3c57c0a-c720-4cca-b03c-9d84e6d7f3ec.Move File or Folder.Secondary",
+      "id": "Propertyc3c57c0a-c720-4cca-b03c-9d84e6d7f3ec.Move File or Folder.Secondary02_Processed_InvoicesFalsehttps://drive.google.com/drive/folders/1BJjpvbJx-67Ies55CX3ZbXKJ1YqPM2xdFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "02_Processed_Invoices",
+          "isExpression": false,
+          "displayName": "Destination folder",
+          "description": "The destination folder"
+        },
+        "ID": {
+          "defaultValue": "https://drive.google.com/drive/folders/1BJjpvbJx-67Ies55CX3ZbXKJ1YqPM2xd",
+          "isExpression": false,
+          "displayName": "Destination folder",
+          "description": "The destination folder"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "Move File or Folder",
+        "ObjectName": "CuratedFolder",
+        "DisplayLabel": "FullName",
+        "ParentResourceKey": "Connection.c3c57c0a-c720-4cca-b03c-9d84e6d7f3ec"
+      }
+    }
+  ]
+}

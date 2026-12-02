@@ -1,0 +1,27 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Get transaction item",
+      "activityId": "GetQueueItem_2",
+      "resource": "queue",
+      "key": "baljeet.inbox@gmail.com's workspace.Invoices_Queue",
+      "id": "queuebaljeet.inbox@gmail.com's workspace.Invoices_Queuebaljeet.inbox@gmail.com's workspaceFalseInvoices_QueueFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "baljeet.inbox@gmail.com's workspace",
+          "isExpression": false,
+          "displayName": "Folder path"
+        },
+        "name": {
+          "defaultValue": "Invoices_Queue",
+          "isExpression": false,
+          "displayName": "Queue name"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    }
+  ]
+}

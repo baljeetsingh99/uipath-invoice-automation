@@ -1,0 +1,6 @@
+{
+  "Name": "Invoice_Dispatcher",
+  "ProjectType": "Process",
+  "Description": "Invoice Dispatcher description",
+  "MainFile": "Main.xaml"
+}

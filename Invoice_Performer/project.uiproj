@@ -1,0 +1,6 @@
+{
+  "Name": "Invoice_Performer",
+  "ProjectType": "Process",
+  "Description": "Robotic Enterprise Framework Invoice_Performer",
+  "MainFile": "Main.xaml"
+}
